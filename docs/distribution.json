@@ -1,0 +1,692 @@
+{
+  "version": "1.0.0",
+  "launcherVersion": "2.2.24",
+  "discord": {
+    "clientId": "",
+    "smallImageText": "ZeroQuest Network",
+    "smallImageKey": "zonacero"
+  },
+  "servers": [
+    {
+      "id": "cobblemon-fabric-1.21.1-1.21.1",
+      "name": "Cobblemon",
+      "description": "Explora el mundo Pokémon con Cobblemon en Minecraft 1.21.1.",
+      "icon": "https://zonaceropokemon.github.io/zeroquest-files/icon.png",
+      "version": "1.0.0",
+      "address": "zonacero.me:32788",
+      "minecraftVersion": "1.21.1",
+      "discord": {
+        "shortId": "Cobblemon 1.21.1",
+        "largeImageText": "ZeroQuest Network",
+        "largeImageKey": "cobblemon"
+      },
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.18.4",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1944518,
+            "MD5": "56c00fa22e0452e8567be1feae73c3b9",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/56c00fa2-fabric-loader-0.18.4.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.1-fabric-0.18.4",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2847,
+                "MD5": "8fc7372d8c12a268f6cb84d9bd6e4a7a",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/8fc7372d-1.21.1-fabric-0.18.4.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.9",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126122,
+                "MD5": "6d1dd0482c03a6dc1807d9d004456021",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/6d1dd048-asm-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.9",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35149,
+                "MD5": "f07383cfbd50f097558341a03b8871e1",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/f07383cf-asm-analysis-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.9",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74348,
+                "MD5": "8103b3de8f48fb4c7f97efdaa46ce809",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/8103b3de-asm-commons-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.9",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51947,
+                "MD5": "912eeaba1a63d574ffc66c651c7c6725",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/912eeaba-asm-tree-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.9",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94565,
+                "MD5": "ef5e90e736cd09bc407c1d46a3faba0f",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/ef5e90e7-asm-util-9.9.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.0+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1505269,
+                "MD5": "d27dcb910788a0bd4bea72942a714093",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/d27dcb91-sponge-mixin-0.17.0_mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.1",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 657725,
+                "MD5": "850be48a3406b9efdf8e64b1c2db97f8",
+                "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/libs/850be48a-intermediary-1.21.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "options.txt",
+          "name": "options",
+          "type": "File",
+          "artifact": {
+            "size": 11242,
+            "MD5": "927287f4333f223714c5c0c69eede5d3",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/keybinds/927287f4-options.txt",
+            "path": "config/zeroquest/keybinds.txt"
+          }
+        },
+        {
+          "id": "zq.mods:accessories:1.1.0-beta.54_1.21.1",
+          "name": "Accessories",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1103673,
+            "MD5": "6dc66c76438b7f1715fe4260abb463b0",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/6dc66c76-accessories-fabric-1.1.0-beta.54_1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:architectury:13.0.12",
+          "name": "Architectury",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 600949,
+            "MD5": "18266a7d285cf37bc0a78f1f9c043d85",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/18266a7d-architectury-13.0.12-fabric.jar"
+          }
+        },
+        {
+          "id": "zq.mods:asymmetricbattles:1.5.7_1.21.1",
+          "name": "Asymmetric Battles API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1416117,
+            "MD5": "bb5133f06a3988c077d6e7ccb97da59e",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/bb5133f0-asymmetricbattles-fabric-1.5.7_1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:athena:4.0.6",
+          "name": "Athena",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 88425,
+            "MD5": "a549af3b3a32722ab81ff11d9f44f90b",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a549af3b-athena-fabric-1.21.1-4.0.6.jar"
+          }
+        },
+        {
+          "id": "zq.mods:badoptimizations:3.0.1",
+          "name": "BadOptimizations",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 122050,
+            "MD5": "5cba44a3354f8040b407393a4c1de2d9",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/5cba44a3-BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+          }
+        },
+        {
+          "id": "zq.mods:catchindicator:3.2",
+          "name": "Catch Indicator",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 405347,
+            "MD5": "bae01a6af6ed0b249ece743941fff40a",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/bae01a6a-catchindicator-fabric-3.2.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cloth-config:15.0.166",
+          "name": "Cloth Config v15",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1157952,
+            "MD5": "7bb19cc7ddd9fdcf1f5399fcda199b5f",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/7bb19cc7-cloth-config-15.0.166-fabric.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblefurnies:1.2.1",
+          "name": "CobbleFurnies",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2519324,
+            "MD5": "7f2815b41329f442f32349abf1fbd55d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/7f2815b4-CobbleFurnies-Fabric-1.21.1-1.2.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblemon:1.8.4_1.21.1",
+          "name": "Cobblemon",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 139966403,
+            "MD5": "717372480c2254cddc8b5a031ec4e7fa",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/71737248-Cobblemon-fabric-1.8.4_1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblemonbattleintroduction:1.0",
+          "name": "Cobblemon Battle Introduction",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 403623,
+            "MD5": "a9217510d7128b9894541bafedcf06bc",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a9217510-cobblemon-battle-introduction-1.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:fightorflight:0.12.0",
+          "name": "Cobblemon Fight or Flight Fabric",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1625099,
+            "MD5": "56542b5494e15e713c4612bb748870c9",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/56542b54-fightorflight-fabric-0.12.0.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblemonraiddens:0.14.10_1.21.1",
+          "name": "Cobblemon Raid Dens",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3135677,
+            "MD5": "470949d1e1c21b7b6946a85539144275",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/470949d1-cobblemonraiddens-fabric-0.14.10_1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblemontrialsedition:3.0.1",
+          "name": "Cobblemon Trials Edition",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 528867,
+            "MD5": "86a65f9b44e50fc52759fe05fe6ef8cc",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/86a65f9b-CobblemonTrialsEdition-fabric-3.0.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:mega_showdown:1.4_1.8.4_1.21.1-release",
+          "name": "Cobblemon: Mega Showdown",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 20276173,
+            "MD5": "8166d75d33ab30145463266f611855f7",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/8166d75d-mega_showdown-fabric-1.4_1.8.4_1.21.1-release.jar"
+          }
+        },
+        {
+          "id": "zq.mods:raid_den_plus:0.1.2",
+          "name": "Cobblemon: Raid Den Plus",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 19508482,
+            "MD5": "f43487bad4e791df5be2227c80e19e9b",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/f43487ba-cobblemon-raid-den-plus-fabric-0.1.2.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblesafari:0.4.1",
+          "name": "CobbleSafari",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 73776706,
+            "MD5": "e7564c6330714af1256b3af02d12736b",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/e7564c63-cobblesafari-fabric-1.21.1-0.4.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobbletunes:1.3",
+          "name": "CobbleTunes - Music Framework",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 412318,
+            "MD5": "eb24a24c5be580a35cdf769398c4fd07",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/eb24a24c-cobbletunes-1.3.jar"
+          }
+        },
+        {
+          "id": "zq.mods:crafttweaker:21.0.38",
+          "name": "CraftTweaker",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4178419,
+            "MD5": "967bf1fe22ea2af08ec1746c6f29a124",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/967bf1fe-CraftTweaker-fabric-1.21.1-21.0.38.jar"
+          }
+        },
+        {
+          "id": "zq.mods:diegesis:1.0.0-beta.28",
+          "name": "Diegesis",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1929059,
+            "MD5": "d9bb20793fb4bece6ae5cfc803a90406",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/d9bb2079-diegesis-fabric-1.21.1-1.0.0-beta.28.jar"
+          }
+        },
+        {
+          "id": "zq.mods:diorama:0.15.1_1.21-1.21.1",
+          "name": "Diorama",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2079500,
+            "MD5": "cd8dccf8f166ca2fb83331d0b07bd99c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/cd8dccf8-diorama-0.15.1_1.21-1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:entity_model_features:3.3.16",
+          "name": "Entity Model Features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 672858,
+            "MD5": "6f7cf647da9f2b5c99661084109ab24f",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/6f7cf647-entity_model_features-3.3.16-1.21-fabric.jar"
+          }
+        },
+        {
+          "id": "zq.mods:entity_texture_features:7.2.10",
+          "name": "Entity Texture Features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 830040,
+            "MD5": "b81199656d383f5ce07c8fc6e0ee5f34",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/b8119965-entity_texture_features-7.2.10-1.21-fabric.jar"
+          }
+        },
+        {
+          "id": "zq.mods:entityculling:1.12.3",
+          "name": "EntityCulling",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1536680,
+            "MD5": "4e3c20995231312071624a569630ecbc",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/4e3c2099-entityculling-fabric-1.12.3-mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:fabric-api:0.116.19_1.21.1",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2453994,
+            "MD5": "54f138fda83786e654de61c83a96ff8c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/54f138fd-fabric-api-0.116.19_1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:fabric-language-kotlin:1.14.4_kotlin.2.5.0",
+          "name": "Fabric Language Kotlin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 8344584,
+            "MD5": "0a699de3d7d3314b1d7362c6224a8bc0",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/0a699de3-fabric-language-kotlin-1.14.4_kotlin.2.5.0.jar"
+          }
+        },
+        {
+          "id": "zq.mods:farmersdelight:1.21.1-3.3.6_refabricated",
+          "name": "Farmer's Delight",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3243316,
+            "MD5": "a57cff6da78644ae8e839b5d2f5eae15",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a57cff6d-FarmersDelight-1.21.1-3.3.6_refabricated.jar"
+          }
+        },
+        {
+          "id": "zq.mods:faux-custom-entity-data:13.0.1",
+          "name": "Faux-Custom-Entity-Data",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 15966,
+            "MD5": "152ad82fd20ab2fd34bcd387bad5dde7",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/152ad82f-FauxCustomEntityData-fabric-1.21.1-13.0.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:ferritecore:7.0.3",
+          "name": "FerriteCore",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 123450,
+            "MD5": "b8513c8c3eef01ea1117ed8d8cba060d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/b8513c8c-ferritecore-7.0.3-fabric.jar"
+          }
+        },
+        {
+          "id": "zq.mods:geckolib:4.9.6",
+          "name": "GeckoLib 4",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 669054,
+            "MD5": "9b5f2f398b2cd7a69003386b589b62f3",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/9b5f2f39-geckolib-fabric-1.21.1-4.9.6.jar"
+          }
+        },
+        {
+          "id": "zq.mods:handson_delight:1.10.1",
+          "name": "Hands-On Delight",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2055087,
+            "MD5": "77953727e8c94d1ed737f7117d43dae9",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/77953727-handson_delight-fabric-1.21.1-1.10.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:immediatelyfast:1.6.15_1.21.1",
+          "name": "ImmediatelyFast",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 342235,
+            "MD5": "66b44206af5115e07e22804ee414fb02",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/66b44206-ImmediatelyFast-Fabric-1.6.15_1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:iris:1.8.14-beta.1_mc1.21.1",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2791343,
+            "MD5": "4399f0c3edfe2af7f61db3725fe5c751",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/4399f0c3-iris-fabric-1.8.14-beta.1_mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:jade:15.10.6_fabric",
+          "name": "Jade",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 740746,
+            "MD5": "be81fdbb2c03889c463260b52739621c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/be81fdbb-Jade-1.21.1-Fabric-15.10.6.jar"
+          }
+        },
+        {
+          "id": "zq.mods:jei:19.76.1.484",
+          "name": "Just Enough Items",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7141160,
+            "MD5": "f8e558c2396a2171e3119846e79cc9f8",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/f8e558c2-jei-1.21.1-fabric-19.76.1.484.jar"
+          }
+        },
+        {
+          "id": "zq.mods:krypton:0.2.8",
+          "name": "Krypton",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 161045,
+            "MD5": "9ba3d734dac0e59deb4721f2f23c65ad",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/9ba3d734-krypton-0.2.8.jar"
+          }
+        },
+        {
+          "id": "zq.mods:lithium:0.15.4_mc1.21.1",
+          "name": "Lithium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 797454,
+            "MD5": "6fd6783640f42130f041b50cca2d3be6",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/6fd67836-lithium-fabric-0.15.4_mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:mezz_config:0.7.5",
+          "name": "MezzConfig",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 395154,
+            "MD5": "b5317705f6fb9128c7f5d8c5fd5fab15",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/b5317705-mezz_config-1.21.1-fabric-0.7.5.jar"
+          }
+        },
+        {
+          "id": "zq.mods:modmenu:11.0.5",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 975846,
+            "MD5": "52ed39a3015ef3e6b02915d87a8aabae",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/52ed39a3-modmenu-11.0.5.jar"
+          }
+        },
+        {
+          "id": "zq.mods:moreculling:1.0.11",
+          "name": "More Culling",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 333742,
+            "MD5": "bf2c3867fbf90b64a26ce61adfc65828",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/bf2c3867-moreculling-fabric-1.21.1-1.0.11.jar"
+          }
+        },
+        {
+          "id": "zq.mods:os_cobblemon_library:1.7.1",
+          "name": "OS Cobblemon Library",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 128396,
+            "MD5": "a822c2912fc61a42dbb05d581c685d37",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a822c291-os-cobblemon-library-fabric-1.7.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:owo:0.12.15.4_1.21",
+          "name": "oωo",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1183559,
+            "MD5": "3627aee17111e12a8c66928f5d7a3fba",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/3627aee1-owo-lib-0.12.15.4_1.21.jar"
+          }
+        },
+        {
+          "id": "zq.mods:placeholder-api:2.4.2_1.21",
+          "name": "Placeholder API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 232325,
+            "MD5": "4de8568a088a276c94168514d625413d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/4de8568a-placeholder-api-2.4.2_1.21.jar"
+          }
+        },
+        {
+          "id": "zq.mods:punchy:3.2c",
+          "name": "Punchy",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 4233478,
+            "MD5": "0321e6cbf8cd19670409d96c76e1a6dc",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/0321e6cb-punchy-3.2c-fabric-1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:punchy_moves:1.1",
+          "name": "Punchy Moves",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1906498,
+            "MD5": "98f338258feca132047b16a918492f83",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/98f33825-punchy-moves-1.1-fabric-1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:scalablelux:0.1.0.1_fabric.d0d58ab",
+          "name": "ScalableLux",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 177266,
+            "MD5": "34cb60a3db0f2439db221bc3325c1411",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/34cb60a3-ScalableLux-0.1.0.1_fabric.d0d58ab-all.jar"
+          }
+        },
+        {
+          "id": "zq.mods:voicechat:1.21.1-2.6.22",
+          "name": "Simple Voice Chat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5369475,
+            "MD5": "dccfc2a487792d2d52ca91d19b9d7f6d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/dccfc2a4-voicechat-fabric-1.21.1-2.6.22.jar"
+          }
+        },
+        {
+          "id": "zq.mods:sodium:0.8.15_mc1.21.1",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1578370,
+            "MD5": "943a1f90525ebc71feafb34a2634c735",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/943a1f90-sodium-fabric-0.8.15_mc1.21.1.jar"
+          }
+        },
+        {
+          "id": "zq.mods:yosbr:0.1.2",
+          "name": "YOSBR",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 17373,
+            "MD5": "9fcce225f25b6fd17921c87ff1c720f1",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/9fcce225-yosbr-0.1.2.jar"
+          }
+        },
+        {
+          "id": "zq.mods:zamega:1.8.2_1.8.2",
+          "name": "zamega",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 896936,
+            "MD5": "60f2f9b840be6b0ce82a543e11a9fffd",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/60f2f9b8-zamega-fabric-1.8.2_1.8.2.jar"
+          }
+        },
+        {
+          "id": "CobbleTunes_ResourcePack.zip",
+          "name": "CobbleTunes_ResourcePack",
+          "type": "File",
+          "artifact": {
+            "size": 828545318,
+            "MD5": "d74fd2577fbc5e2595e36688d2bf92f4",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/d74fd257-CobbleTunes_ResourcePack.zip",
+            "path": "resourcepacks/CobbleTunes_ResourcePack.zip"
+          }
+        },
+        {
+          "id": "Fluid & Foolish 1.0.1.zip",
+          "name": "Fluid & Foolish 1.0.1",
+          "type": "File",
+          "artifact": {
+            "size": 1881476,
+            "MD5": "fd730903ca1ce7aed043249563186b97",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/fd730903-Fluid___Foolish_1.0.1.zip",
+            "path": "resourcepacks/Fluid & Foolish 1.0.1.zip"
+          }
+        },
+        {
+          "id": "ZeroQuest_Network_V0.0.3.zip",
+          "name": "ZeroQuest_Network_V0.0.3",
+          "type": "File",
+          "artifact": {
+            "size": 5268804,
+            "MD5": "03672f988ae84cb69e75ea243d68353b",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/03672f98-ZeroQuest_Network_V0.0.3.zip",
+            "path": "resourcepacks/ZeroQuest_Network_V0.0.3.zip"
+          }
+        },
+        {
+          "id": "BSL_v10.1.9.zip",
+          "name": "BSL_v10.1.9",
+          "type": "File",
+          "artifact": {
+            "size": 1137645,
+            "MD5": "8e010049b8833e8bc8f91c294e83b828",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/shaderpacks/8e010049-BSL_v10.1.9.zip",
+            "path": "shaderpacks/BSL_v10.1.9.zip"
+          }
+        },
+        {
+          "id": "ComplementaryReimagined_r5.10.1.zip",
+          "name": "ComplementaryReimagined_r5.10.1",
+          "type": "File",
+          "artifact": {
+            "size": 567666,
+            "MD5": "61c264649b99c8b419dba79ef213d5fd",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/shaderpacks/61c26464-ComplementaryReimagined_r5.10.1.zip",
+            "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip"
+          }
+        },
+        {
+          "id": "photon_v1.4.zip",
+          "name": "photon_v1.4",
+          "type": "File",
+          "artifact": {
+            "size": 3857333,
+            "MD5": "7f9c66fb3149bc26036bc21ecbb99052",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/shaderpacks/7f9c66fb-photon_v1.4.zip",
+            "path": "shaderpacks/photon_v1.4.zip"
+          }
+        }
+      ],
+      "javaOptions": {
+        "supported": "21.x",
+        "suggestedMajor": 21
+      }
+    }
+  ]
+}
