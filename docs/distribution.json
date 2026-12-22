@@ -267,13 +267,13 @@
           }
         },
         {
-          "id": "zq.mods:raid_den_plus:0.1.2",
+          "id": "zq.mods:raid_den_plus:0.2.0_hotfix",
           "name": "Cobblemon: Raid Den Plus",
           "type": "FabricMod",
           "artifact": {
-            "size": 19508482,
-            "MD5": "f43487bad4e791df5be2227c80e19e9b",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/f43487ba-cobblemon-raid-den-plus-fabric-0.1.2.jar"
+            "size": 16448132,
+            "MD5": "d85f4ef40d9cdaeef179839adf6db549",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/d85f4ef4-cobblemon-raid-den-plus-fabric-0.2.0-hotfix.jar"
           }
         },
         {
@@ -327,23 +327,23 @@
           }
         },
         {
-          "id": "zq.mods:entity_model_features:3.3.16",
+          "id": "zq.mods:entity_model_features:3.3.17",
           "name": "Entity Model Features",
           "type": "FabricMod",
           "artifact": {
-            "size": 672858,
-            "MD5": "6f7cf647da9f2b5c99661084109ab24f",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/6f7cf647-entity_model_features-3.3.16-1.21-fabric.jar"
+            "size": 676268,
+            "MD5": "1baa6758d082ab7297c4202279d7b66d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/1baa6758-entity_model_features-3.3.17-1.21-fabric.jar"
           }
         },
         {
-          "id": "zq.mods:entity_texture_features:7.2.10",
+          "id": "zq.mods:entity_texture_features:7.2.11",
           "name": "Entity Texture Features",
           "type": "FabricMod",
           "artifact": {
-            "size": 830040,
-            "MD5": "b81199656d383f5ce07c8fc6e0ee5f34",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/b8119965-entity_texture_features-7.2.10-1.21-fabric.jar"
+            "size": 830397,
+            "MD5": "890cc6121190d2d6d07eefbd47d01f55",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/890cc612-entity_texture_features-7.2.11-1.21-fabric.jar"
           }
         },
         {
@@ -487,13 +487,13 @@
           }
         },
         {
-          "id": "zq.mods:mezz_config:0.7.5",
+          "id": "zq.mods:mezz_config:0.7.6",
           "name": "MezzConfig",
           "type": "FabricMod",
           "artifact": {
-            "size": 395154,
-            "MD5": "b5317705f6fb9128c7f5d8c5fd5fab15",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/b5317705-mezz_config-1.21.1-fabric-0.7.5.jar"
+            "size": 395153,
+            "MD5": "0a956e743ec98e21f792f99cd69f1404",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/0a956e74-mezz_config-1.21.1-fabric-0.7.6.jar"
           }
         },
         {
@@ -597,6 +597,16 @@
           }
         },
         {
+          "id": "zq.mods:tcgcobblemon:2.3.0",
+          "name": "tcg-cobblemon",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3700741,
+            "MD5": "4c003274120809b85efa06df8b96fb2c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/4c003274-tcg-cobblemon-2.3.0.jar"
+          }
+        },
+        {
           "id": "zq.mods:yosbr:0.1.2",
           "name": "YOSBR",
           "type": "FabricMod",
@@ -650,14 +660,14 @@
           }
         },
         {
-          "id": "BSL_v10.1.9.zip",
-          "name": "BSL_v10.1.9",
+          "id": "BSL_v10.1.10.zip",
+          "name": "BSL_v10.1.10",
           "type": "File",
           "artifact": {
-            "size": 1137645,
-            "MD5": "8e010049b8833e8bc8f91c294e83b828",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/shaderpacks/8e010049-BSL_v10.1.9.zip",
-            "path": "shaderpacks/BSL_v10.1.9.zip"
+            "size": 1137708,
+            "MD5": "7e3f5e42b835145c61cfaafe8bf8ad8c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/shaderpacks/7e3f5e42-BSL_v10.1.10.zip",
+            "path": "shaderpacks/BSL_v10.1.10.zip"
           }
         },
         {
