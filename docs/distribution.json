@@ -147,13 +147,13 @@
           }
         },
         {
-          "id": "zq.mods:asymmetricbattles:1.5.7_1.21.1",
+          "id": "zq.mods:asymmetricbattles:1.5.8_1.21.1",
           "name": "Asymmetric Battles API",
           "type": "FabricMod",
           "artifact": {
-            "size": 1416117,
-            "MD5": "bb5133f06a3988c077d6e7ccb97da59e",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/bb5133f0-asymmetricbattles-fabric-1.5.7_1.21.1.jar"
+            "size": 1416128,
+            "MD5": "ae333be7aaba815bf6921727a8755f51",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/ae333be7-asymmetricbattles-fabric-1.5.8_1.21.1.jar"
           }
         },
         {
@@ -237,13 +237,13 @@
           }
         },
         {
-          "id": "zq.mods:cobblemonraiddens:0.14.10_1.21.1",
+          "id": "zq.mods:cobblemonraiddens:0.14.11_1.21.1",
           "name": "Cobblemon Raid Dens",
           "type": "FabricMod",
           "artifact": {
-            "size": 3135677,
-            "MD5": "470949d1e1c21b7b6946a85539144275",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/470949d1-cobblemonraiddens-fabric-0.14.10_1.21.1.jar"
+            "size": 3145427,
+            "MD5": "60d5a78114e48bb28b38aa5824047619",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/60d5a781-cobblemonraiddens-fabric-0.14.11_1.21.1.jar"
           }
         },
         {
@@ -307,23 +307,23 @@
           }
         },
         {
-          "id": "zq.mods:diegesis:1.0.0-beta.28",
+          "id": "zq.mods:diegesis:1.0.0-beta.30",
           "name": "Diegesis",
           "type": "FabricMod",
           "artifact": {
-            "size": 1929059,
-            "MD5": "d9bb20793fb4bece6ae5cfc803a90406",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/d9bb2079-diegesis-fabric-1.21.1-1.0.0-beta.28.jar"
+            "size": 2033362,
+            "MD5": "8c1a4f361dcb328a33509bc43fe08ae9",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/8c1a4f36-diegesis-fabric-1.21.1-1.0.0-beta.30.jar"
           }
         },
         {
-          "id": "zq.mods:diorama:0.15.1_1.21-1.21.1",
+          "id": "zq.mods:diorama:0.16.0_1.21-1.21.1",
           "name": "Diorama",
           "type": "FabricMod",
           "artifact": {
-            "size": 2079500,
-            "MD5": "cd8dccf8f166ca2fb83331d0b07bd99c",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/cd8dccf8-diorama-0.15.1_1.21-1.21.1.jar"
+            "size": 2161032,
+            "MD5": "888a7c997974b4b09e7a2f83d657bbe7",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/888a7c99-diorama-0.16.0_1.21-1.21.1.jar"
           }
         },
         {
@@ -417,13 +417,13 @@
           }
         },
         {
-          "id": "zq.mods:handson_delight:1.10.1",
+          "id": "zq.mods:handson_delight:1.11.0",
           "name": "Hands-On Delight",
           "type": "FabricMod",
           "artifact": {
-            "size": 2055087,
-            "MD5": "77953727e8c94d1ed737f7117d43dae9",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/77953727-handson_delight-fabric-1.21.1-1.10.1.jar"
+            "size": 2146449,
+            "MD5": "0ccf41aa6a5679326e37463be6009b85",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/0ccf41aa-handson_delight-fabric-1.21.1-1.11.0.jar"
           }
         },
         {
