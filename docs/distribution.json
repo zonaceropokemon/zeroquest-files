@@ -267,13 +267,13 @@
           }
         },
         {
-          "id": "zq.mods:raid_den_plus:0.2.0_hotfix",
+          "id": "zq.mods:raid_den_plus:0.4.0",
           "name": "Cobblemon: Raid Den Plus",
           "type": "FabricMod",
           "artifact": {
-            "size": 16448132,
-            "MD5": "d85f4ef40d9cdaeef179839adf6db549",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/d85f4ef4-cobblemon-raid-den-plus-fabric-0.2.0-hotfix.jar"
+            "size": 82337694,
+            "MD5": "a17dfb1c558843ca998d82d5e4ffc05c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a17dfb1c-cobblemon-raid-den-plus-fabric-0.4.0.jar"
           }
         },
         {
@@ -307,13 +307,13 @@
           }
         },
         {
-          "id": "zq.mods:diegesis:1.0.0-beta.30",
+          "id": "zq.mods:diegesis:1.0.0-beta.34",
           "name": "Diegesis",
           "type": "FabricMod",
           "artifact": {
-            "size": 2033362,
-            "MD5": "8c1a4f361dcb328a33509bc43fe08ae9",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/8c1a4f36-diegesis-fabric-1.21.1-1.0.0-beta.30.jar"
+            "size": 2163117,
+            "MD5": "c5704b292701a63a5ed45e8aeb76486d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/c5704b29-diegesis-fabric-1.21.1-1.0.0-beta.34.jar"
           }
         },
         {
@@ -417,23 +417,23 @@
           }
         },
         {
-          "id": "zq.mods:handson_delight:1.11.0",
+          "id": "zq.mods:handson_delight:1.11.1",
           "name": "Hands-On Delight",
           "type": "FabricMod",
           "artifact": {
-            "size": 2146449,
-            "MD5": "0ccf41aa6a5679326e37463be6009b85",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/0ccf41aa-handson_delight-fabric-1.21.1-1.11.0.jar"
+            "size": 2148471,
+            "MD5": "d29940f87108df3ca5c7b330fdeb5d6e",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/d29940f8-handson_delight-fabric-1.21.1-1.11.1.jar"
           }
         },
         {
-          "id": "zq.mods:immediatelyfast:1.6.15_1.21.1",
+          "id": "zq.mods:immediatelyfast:1.6.16_1.21.1",
           "name": "ImmediatelyFast",
           "type": "FabricMod",
           "artifact": {
-            "size": 342235,
-            "MD5": "66b44206af5115e07e22804ee414fb02",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/66b44206-ImmediatelyFast-Fabric-1.6.15_1.21.1.jar"
+            "size": 341187,
+            "MD5": "3d76d97029223a57e291f676c8eb6d5d",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/3d76d970-ImmediatelyFast-Fabric-1.6.16_1.21.1.jar"
           }
         },
         {
