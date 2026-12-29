@@ -669,14 +669,14 @@
           }
         },
         {
-          "id": "ZeroQuest_Network_V0.0.3.zip",
-          "name": "ZeroQuest_Network_V0.0.3",
+          "id": "ZeroQuest_Network_V0.0.4.zip",
+          "name": "ZeroQuest_Network_V0.0.4",
           "type": "File",
           "artifact": {
-            "size": 5268804,
-            "MD5": "03672f988ae84cb69e75ea243d68353b",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/03672f98-ZeroQuest_Network_V0.0.3.zip",
-            "path": "resourcepacks/ZeroQuest_Network_V0.0.3.zip"
+            "size": 5311401,
+            "MD5": "49809dd6e66a232d55e53d41f6dbf401",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/49809dd6-ZeroQuest_Network_V0.0.4.zip",
+            "path": "resourcepacks/ZeroQuest_Network_V0.0.4.zip"
           }
         },
         {
