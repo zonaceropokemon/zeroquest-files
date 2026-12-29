@@ -227,13 +227,13 @@
           }
         },
         {
-          "id": "zq.mods:cobblefix:0.1.1",
+          "id": "zq.mods:cobblefix:0.1.2",
           "name": "Cobblemon Cinematics Fix",
           "type": "FabricMod",
           "artifact": {
-            "size": 5055,
-            "MD5": "7780caac9bd320baba273faf1ece62ed",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/7780caac-cobblemon-cinematics-fix-0.1.1.jar"
+            "size": 7248,
+            "MD5": "f46b4fbff5aac2935e17ca15b5856e4c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/f46b4fbf-cobblemon-cinematics-fix-0.1.2.jar"
           }
         },
         {
