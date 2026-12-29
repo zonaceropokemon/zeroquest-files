@@ -227,6 +227,16 @@
           }
         },
         {
+          "id": "zq.mods:cobblefix:0.1.0",
+          "name": "Cobblemon Cinematics Fix",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3374,
+            "MD5": "75a496cf135958fd49edcc2408015b1c",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/75a496cf-cobblemon-cinematics-fix-0.1.0.jar"
+          }
+        },
+        {
           "id": "zq.mods:fightorflight:0.12.0",
           "name": "Cobblemon Fight or Flight Fabric",
           "type": "FabricMod",
@@ -234,6 +244,16 @@
             "size": 1625099,
             "MD5": "56542b5494e15e713c4612bb748870c9",
             "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/56542b54-fightorflight-fabric-0.12.0.jar"
+          }
+        },
+        {
+          "id": "zq.mods:cobblemon_immersive_battles:1.0.0",
+          "name": "Cobblemon Immersive Battles",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 222592,
+            "MD5": "11a9d5b79a43b2359313b5edde411385",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/11a9d5b7-Cobblemon-Immersive-Battles-fabric-1.0.0.jar"
           }
         },
         {
@@ -267,13 +287,13 @@
           }
         },
         {
-          "id": "zq.mods:raid_den_plus:0.4.0",
+          "id": "zq.mods:raid_den_plus:0.4.1",
           "name": "Cobblemon: Raid Den Plus",
           "type": "FabricMod",
           "artifact": {
-            "size": 82337694,
-            "MD5": "a17dfb1c558843ca998d82d5e4ffc05c",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a17dfb1c-cobblemon-raid-den-plus-fabric-0.4.0.jar"
+            "size": 82341995,
+            "MD5": "633a9a58434cea57d129ed319435650f",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/633a9a58-cobblemon-raid-den-plus-fabric-0.4.1.jar"
           }
         },
         {
