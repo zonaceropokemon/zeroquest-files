@@ -227,16 +227,6 @@
           }
         },
         {
-          "id": "zq.mods:cobblefix:0.1.4",
-          "name": "Cobblemon Cinematics Fix",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 4160,
-            "MD5": "caffe4494863a18c9314ba82406bf170",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/caffe449-cobblemon-cinematics-fix-0.1.4.jar"
-          }
-        },
-        {
           "id": "zq.mods:fightorflight:0.12.0",
           "name": "Cobblemon Fight or Flight Fabric",
           "type": "FabricMod",
