@@ -277,13 +277,13 @@
           }
         },
         {
-          "id": "zq.mods:raid_den_plus:0.4.1",
+          "id": "zq.mods:raid_den_plus:0.5.0",
           "name": "Cobblemon: Raid Den Plus",
           "type": "FabricMod",
           "artifact": {
-            "size": 82341995,
-            "MD5": "633a9a58434cea57d129ed319435650f",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/633a9a58-cobblemon-raid-den-plus-fabric-0.4.1.jar"
+            "size": 86820774,
+            "MD5": "62482ae0644f18a14f2a54ac4cc53447",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/62482ae0-cobblemon-raid-den-plus-0.5.0.jar"
           }
         },
         {
@@ -659,14 +659,14 @@
           }
         },
         {
-          "id": "ZeroQuest_Network_V0.0.4.zip",
-          "name": "ZeroQuest_Network_V0.0.4",
+          "id": "ZeroQuest_Network_V0.0.5.zip",
+          "name": "ZeroQuest_Network_V0.0.5",
           "type": "File",
           "artifact": {
-            "size": 5311401,
-            "MD5": "49809dd6e66a232d55e53d41f6dbf401",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/49809dd6-ZeroQuest_Network_V0.0.4.zip",
-            "path": "resourcepacks/ZeroQuest_Network_V0.0.4.zip"
+            "size": 5312556,
+            "MD5": "1b239ea19df8fcf8ec1da2738660ad96",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/1b239ea1-ZeroQuest_Network_V0.0.5.zip",
+            "path": "resourcepacks/ZeroQuest_Network_V0.0.5.zip"
           }
         },
         {
