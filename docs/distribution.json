@@ -217,6 +217,16 @@
           }
         },
         {
+          "id": "zq.mods:cobblemonbattleintroduction:1.0",
+          "name": "Cobblemon Battle Introduction",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 403623,
+            "MD5": "a9217510d7128b9894541bafedcf06bc",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/mods/a9217510-cobblemon-battle-introduction-1.1.jar"
+          }
+        },
+        {
           "id": "zq.mods:fightorflight:0.12.0",
           "name": "Cobblemon Fight or Flight Fabric",
           "type": "FabricMod",
