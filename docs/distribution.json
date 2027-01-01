@@ -120,9 +120,9 @@
           "name": "options",
           "type": "File",
           "artifact": {
-            "size": 11242,
-            "MD5": "927287f4333f223714c5c0c69eede5d3",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/keybinds/927287f4-options.txt",
+            "size": 11589,
+            "MD5": "2027cd72bdc6aa8af2e36d3c698a764a",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/keybinds/2027cd72-options.txt",
             "path": "config/zeroquest/keybinds.txt"
           }
         },
@@ -659,14 +659,14 @@
           }
         },
         {
-          "id": "ZeroQuest_Network_V0.0.5.zip",
-          "name": "ZeroQuest_Network_V0.0.5",
+          "id": "ZeroQuest_Network_V0.0.6.zip",
+          "name": "ZeroQuest_Network_V0.0.6",
           "type": "File",
           "artifact": {
-            "size": 5312556,
-            "MD5": "1b239ea19df8fcf8ec1da2738660ad96",
-            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/1b239ea1-ZeroQuest_Network_V0.0.5.zip",
-            "path": "resourcepacks/ZeroQuest_Network_V0.0.5.zip"
+            "size": 5330477,
+            "MD5": "b966216037d11a90c47b389fd6f9d968",
+            "url": "https://github.com/zonaceropokemon/zeroquest-files/releases/download/resourcepacks/b9662160-ZeroQuest_Network_V0.0.6.zip",
+            "path": "resourcepacks/ZeroQuest_Network_V0.0.6.zip"
           }
         },
         {
